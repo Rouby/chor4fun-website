@@ -918,7 +918,7 @@ const RAW_RUNTIME_STATE =
     ],\
     [\
       "devalue",\
-      "npm:5.5.0"\
+      "npm:5.6.2"\
     ],\
     [\
       "devlop",\
@@ -4249,7 +4249,7 @@ const RAW_RUNTIME_STATE =
           ["cssesc", "npm:3.0.0"],\
           ["debug", "virtual:b7f701c084b5913eb573882b4e51cf02844fc329576739312b57dbec6c77d5cf16a357f7ff50fc28094245de7b5a0911f52c5702f39528acafe93916ee9264dd#npm:4.4.3"],\
           ["deterministic-object-hash", "npm:2.0.2"],\
-          ["devalue", "npm:5.5.0"],\
+          ["devalue", "npm:5.6.2"],\
           ["diff", "npm:5.2.0"],\
           ["dlv", "npm:1.1.3"],\
           ["dset", "npm:3.1.4"],\
@@ -4850,10 +4850,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["devalue", [\
-      ["npm:5.5.0", {\
-        "packageLocation": "./.yarn/cache/devalue-npm-5.5.0-db5339bb5e-7604b11f2a.zip/node_modules/devalue/",\
+      ["npm:5.6.2", {\
+        "packageLocation": "./.yarn/cache/devalue-npm-5.6.2-2703e5baed-654f257ec5.zip/node_modules/devalue/",\
         "packageDependencies": [\
-          ["devalue", "npm:5.5.0"]\
+          ["devalue", "npm:5.6.2"]\
         ],\
         "linkType": "HARD"\
       }]\
